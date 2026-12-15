@@ -1,0 +1,929 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>四影虎影开放青年_青年影像共创计划_开放摄影工作室</title>
+<meta name="description" content="四影虎影开放青年是面向青年创作者的四影虎影开放青年影像共创项目，提供开放拍摄空间、导师陪跑、主题影展与作品发布服务，让每一位开放青年都能被看见。">
+<meta name="keywords" content="四影虎影开放青年,青年影像共创,开放摄影工作室,青年摄影计划,四影虎影">
+<link rel="canonical" href="https://www.siyinghuying-openyouth.cn/">
+<meta property="og:title" content="四影虎影开放青年_青年影像共创计划_开放摄影工作室">
+<meta property="og:description" content="四影虎影开放青年影像共创项目，为青年创作者提供开放拍摄空间、导师陪跑与主题影展发布。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "四影虎影开放青年",
+  "alternateName": "四影虎影开放青年影像共创计划",
+  "url": "https://www.siyinghuying-openyouth.cn/",
+  "description": "四影虎影开放青年是面向青年创作者的四影虎影开放青年影像共创项目，提供开放拍摄空间、导师陪跑、主题影展与作品发布服务。",
+  "foundingDate": "2019-06-18",
+  "areaServed": "中国",
+  "knowsAbout": ["青年影像共创", "开放摄影工作室", "青年摄影计划", "城市纪实影像"],
+  "sameAs": ["https://www.youtube.com/@siyinghuying", "https://www.instagram.com/siyinghuying"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"四影虎影开放青年是什么？","acceptedAnswer":{"@type":"Answer","text":"这是一个面向16至35岁青年的影像共创计划，提供开放摄影棚、器材租借、导师陪跑和主题影展发布，帮助开放青年把想法变成完整的影像作品。"}},
+    {"@type":"Question","name":"加入四影虎影开放青年需要基础吗？","acceptedAnswer":{"@type":"Answer","text":"不需要专业基础。我们设置了入门营、进阶工作坊和自由开放时段，零基础青年可以先从入门营开始，逐步过渡到独立创作。"}},
+    {"@type":"Question","name":"开放摄影工作室如何预约？","acceptedAnswer":{"@type":"Answer","text":"在页面顶部导航进入“开放空间”板块，选择时段与棚型后提交预约意愿，工作人员会在两个工作日内确认时段并发送到场指引。"}},
+    {"@type":"Question","name":"作品会被收录或展出吗？","acceptedAnswer":{"@type":"Answer","text":"每季度举办一次开放青年主题影展，入围作品将在线上影像库与线下展墙同步呈现，并获得作者署名与创作说明收录。"}}
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f4e5f;
+  --brand-2:#2e7286;
+  --accent:#e0703a;
+  --accent-soft:#f6dccd;
+  --ink:#16232a;
+  --ink-soft:#4a5c66;
+  --line:#d7e2e6;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(22,35,42,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.3rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.center{text-align:center;}
+
+/* Header */
+.header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.02em;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo-mark{
+  width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:700;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem;}
+.nav a{
+  padding:.42rem .72rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--accent-soft);color:var(--brand);text-decoration:none;}
+.nav a.active{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-2);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#12303a 0%,var(--brand) 42%,#2b677a 100%);
+  color:#eaf4f7;padding:clamp(3rem,7vw,5.6rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% 40%;
+  width:60vw;height:60vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,112,58,.35),transparent 62%);
+}
+.hero-grid{display:grid;gap:2rem;grid-template-columns:1.15fr .85fr;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.8rem,4.2vw,3rem);margin-bottom:.5em;color:#fff;}
+.hero h1 em{font-style:normal;color:var(--accent-soft);}
+.hero p{color:#cfe3ea;max-width:38em;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;}
+.hero-tags span{
+  font-size:.85rem;padding:.3rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font:inherit;
+  padding:.7rem 1.5rem;border-radius:999px;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,112,58,.32);}
+.btn-primary:hover{background:#cf5f2c;color:#fff;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:transparent;color:#eaf4f7;border:1px solid rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 22px 48px rgba(0,0,0,.3);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+
+/* Stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);
+  border-radius:var(--radius);overflow:hidden;margin-top:-2.4rem;position:relative;z-index:2;
+  box-shadow:var(--shadow);
+}
+.stat{background:var(--card);padding:1.1rem 1rem;text-align:center;}
+.stat b{display:block;font-size:clamp(1.25rem,2.4vw,1.7rem);color:var(--brand);}
+.stat span{font-size:.86rem;color:var(--ink-soft);}
+
+/* Sections */
+.section{padding:clamp(2.6rem,5vw,4.4rem) 0;}
+.section-head{max-width:44rem;margin-bottom:2rem;}
+.section-head .kicker{
+  display:inline-block;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:.5em;
+}
+.lead{color:var(--ink-soft);}
+
+/* Filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+}
+.filter-bar input[type=search]{
+  flex:1 1 220px;min-width:0;padding:.62rem .95rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--card);font:inherit;font-size:.94rem;color:var(--ink);
+}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;font-family:inherit;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-tip{color:var(--ink-soft);font-size:.92rem;padding:.6rem 0;display:none;}
+
+/* Cards */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfd3d9;}
+.card-img{aspect-ratio:16/10;overflow:hidden;}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .card-img img{transform:scale(1.06);}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin-bottom:.4em;}
+.card-meta{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.04em;margin-bottom:.5em;}
+.card-body p{font-size:.94rem;color:var(--ink-soft);}
+.card-actions{margin-top:auto;padding-top:.9rem;display:flex;gap:.5rem;flex-wrap:wrap;}
+
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.34rem .78rem;font-size:.82rem;cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.32rem;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand);background:#f2fafb;}
+.mini-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#9c4318;font-weight:600;}
+
+/* Space blocks */
+.space-grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));}
+.space-item{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.4rem;display:flex;flex-direction:column;gap:.5rem;
+  transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.space-item:hover{border-color:var(--brand-2);box-shadow:var(--shadow);transform:translateY(-4px);}
+.space-item ul{margin:.2rem 0 0;padding-left:1.15rem;color:var(--ink-soft);font-size:.94rem;}
+.space-item li{margin-bottom:.3em;}
+.badge{
+  align-self:flex-start;font-size:.78rem;font-weight:700;color:var(--brand);
+  background:#e6f3f6;border-radius:999px;padding:.2rem .7rem;
+}
+
+/* Timeline / process */
+.flow{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));counter-reset:step;}
+.flow-step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;position:relative;
+}
+.flow-step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:34px;height:34px;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:700;margin-bottom:.7rem;
+}
+
+/* Highlights (like + save + copy) */
+.highlight-grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));}
+.highlight{
+  background:linear-gradient(180deg,#ffffff,#f7fbfc);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+}
+.highlight h3{font-size:1.05rem;}
+
+/* Reviews */
+.reviews{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));}
+.review{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;display:flex;flex-direction:column;
+}
+.review .who{display:flex;align-items:center;gap:.7rem;margin-top:auto;padding-top:.9rem;}
+.avatar{
+  width:42px;height:42px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
+  background:var(--brand);color:#fff;font-weight:700;font-size:.95rem;
+}
+.who b{display:block;font-size:.92rem;}
+.who span{font-size:.8rem;color:var(--ink-soft);}
+.review-more{display:none;margin-top:.8rem;font-size:.92rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:.8rem;}
+.review-more.open{display:block;}
+
+/* FAQ */
+.faq{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:.8rem;}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.2rem;transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand-2);}
+.faq summary{
+  cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";color:var(--accent);font-size:1.3rem;font-weight:700;line-height:1;}
+.faq details[open] summary::after{content:"–";}
+.faq p{margin:.8rem 0 0;color:var(--ink-soft);font-size:.95rem;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand),#2b677a 70%,#357f93);
+  color:#eaf4f7;border-radius:20px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;gap:1.4rem;grid-template-columns:1.2fr .8fr;align-items:center;
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:#cfe3ea;margin-bottom:0;}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cta-form input{
+  flex:1 1 180px;min-width:0;padding:.7rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.12);color:#fff;font:inherit;font-size:.94rem;
+}
+.cta-form input::placeholder{color:#bcd9e2;}
+.cta-form .btn{white-space:nowrap;}
+.form-msg{width:100%;font-size:.88rem;color:var(--accent-soft);min-height:1.4em;}
+
+/* Footer */
+.footer{background:#12303a;color:#a9c4cd;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:clamp(2.6rem,5vw,4rem);}
+.footer h3{color:#e8f3f6;font-size:1rem;}
+.footer a{color:#cfe3ea;}
+.footer a:hover{color:var(--accent-soft);}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:1.4fr 1fr 1fr 1fr;}
+.footer-list{list-style:none;padding:0;margin:0;font-size:.92rem;}
+.footer-list li{margin-bottom:.45em;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#8fb0ba;
+}
+
+/* Toast & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#16232a;color:#fff;padding:.68rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;max-width:86vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.back-top{
+  position:fixed;right:18px;bottom:18px;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.15rem;line-height:1;
+  box-shadow:0 8px 20px rgba(22,35,42,.28);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s,background .2s;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{background:var(--accent);transform:translateY(-3px);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem .9rem 1rem;margin-left:0;
+    box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.6rem .8rem;border-radius:10px;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero{padding:2.4rem 0;}
+}
+@media (max-width:480px){
+  body{font-size:.96rem;}
+  .stat b{font-size:1.2rem;}
+  .btn{padding:.62rem 1.2rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="四影虎影开放青年 首页">
+      <span class="logo-mark" aria-hidden="true">四影</span>四影虎影开放青年
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about" class="active">关于计划</a>
+      <a href="#projects">共创项目</a>
+      <a href="#space">开放空间</a>
+      <a href="#flow">参与流程</a>
+      <a href="#voices">青年口碑</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>四影虎影开放青年，把<em>青年影像</em>拍成一件被记住的事</h1>
+      <p>四影虎影开放青年是一项面向 16 至 35 岁创作者的影像共创计划：开放摄影棚全天候可用，器材墙免费借还，导师驻场陪跑，作品按季度进入开放青年主题影展。我们相信开放的力量——开放青年不必等到“准备好”，先拍起来就有答案。</p>
+      <div class="hero-tags">
+        <span>开放摄影工作室</span>
+        <span>青年影像共创</span>
+        <span>导师陪跑</span>
+        <span>季度主题影展</span>
+      </div>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#join">申请加入四影虎影开放青年</a>
+        <a class="btn btn-ghost" href="#projects">浏览本季共创项目</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1000&q=80" alt="四影虎影开放青年摄影师在开放摄影工作室内调试镜头与灯光" width="1000" height="750" loading="eager">
+    </figure>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="stats" role="list" aria-label="四影虎影开放青年关键数据">
+    <div class="stat" role="listitem"><b>1,860+</b><span>开放青年成员</span></div>
+    <div class="stat" role="listitem"><b>92 场</b><span>年度共创工作坊</span></div>
+    <div class="stat" role="listitem"><b>24 组</b><span>驻场导师团队</span></div>
+    <div class="stat" role="listitem"><b>37 期</b><span>开放青年主题影展</span></div>
+  </div>
+</div>
+
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">About the plan</span>
+      <h2>四影虎影开放青年是什么</h2>
+      <p class="lead">它既不是培训班，也不是比赛。四影虎影开放青年更像一间长期不熄灯的公共暗房：任何人带着一台机器、一个念头走进来，都能在开放摄影工作室里找到设备、伙伴与反馈。我们把“四影虎影开放青年”理解为一种创作约定——四影，指光线、构图、动态与情绪四重视角；虎影，指街头快速抓取的直觉；开放青年，指愿意把过程摊开给彼此看的年轻人。</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1500051638674-ff996a0ec29e?auto=format&fit=crop&w=800&q=80" alt="四影虎影开放青年成员在户外街头进行纪实影像拍摄" width="800" height="500" loading="lazy"></div>
+        <div class="card-body">
+          <h3>开放，是方法论</h3>
+          <p>每一期共创项目都公开招募、公开排期、公开评审记录。开放青年可以看到别人的失败方案，也能把自己的粗剪拿出来讨论。透明让创作提速，也让评价更诚实。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=80" alt="四影虎影开放青年导师在开放摄影工作室讲解布光与镜头语言" width="800" height="500" loading="lazy"></div>
+        <div class="card-body">
+          <h3>陪跑，而非代拍</h3>
+          <p>导师只给判断标准和现场示范，不替成员按下快门。四影虎影开放青年坚持“自己动手成片”，因为作品的署名权必须与决策权同时成立。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1552168324-d612d77725e3?auto=format&fit=crop&w=800&q=80" alt="青年创作者在暗房冲洗胶片照片的黑白工作场景" width="800" height="500" loading="lazy"></div>
+        <div class="card-body">
+          <h3>落点，是一面展墙</h3>
+          <p>项目不追求海量投稿，只希望每一组作品都有完整呈现：系列标题、拍摄手记、器材说明与现场音频。主题影展是四影虎影开放青年的公开答卷。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="projects" style="background:#fff;border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Open projects</span>
+      <h2>本季四影虎影开放青年共创项目</h2>
+      <p class="lead">用标签或搜索快速筛选与你方向相符的共创项目。所有项目均对开放青年免费开放基础名额，部分棚型按时段收取低额维护费。</p>
+    </div>
+
+    <div class="filter-bar">
+      <input type="search" id="projectSearch" placeholder="搜索项目名称或方向，例如：纪实、短片、城市" aria-label="搜索共创项目">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="纪实">纪实</button>
+      <button class="chip" data-filter="短片">短片</button>
+      <button class="chip" data-filter="人像">人像</button>
+      <button class="chip" data-filter="城市">城市</button>
+    </div>
+    <p class="empty-tip" id="emptyTip">没有匹配的项目，试试换一个方向或清空搜索关键词。</p>
+
+    <div class="grid" id="projectGrid">
+      <article class="card" data-cat="纪实">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="四影虎影开放青年夜间城市纪实项目拍摄的街道灯光" width="800" height="500" loading="lazy"></div>
+        <div class="card-body">
+          <div class="card-meta">纪实 · 12 月开放</div>
+          <h3>夜行者的城市切片</h3>
+          <p>连续四周夜间外拍，记录凌晨两点到五点仍亮着的窗口、便利店与路口。成员两人一组，完成 20 张成组叙事。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="128">♥ <span>128</span> 喜欢</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="短片">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=80" alt="青年团队在开放摄影工作室内拍摄三分钟短片的现场" width="800" height="500" loading="lazy"></div>
+        <div class="card-body">
+          <div class="card-meta">短片 · 限 6 组</div>
+          <h3>三分钟，一次不剪接</h3>
+          <p>用一镜到底的方式拍一件小事：一次告别、一场争执、一段沉默。开放青年分组完成剧本、调度与后期声音设计。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="96">♥ <span>96</span> 喜欢</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="人像">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80" alt="四影虎影开放青年人像项目在棚内使用柔光箱刻画人物面部" width="800" height="500" loading="lazy"></div>
+        <div class="card-body">
+          <div class="card-meta">人像 · 每周三晚</div>
+          <h3>一个人，十二种光</h3>
+          <p>同一位模特、同一面背景，用十二种布光方案完成对照练习，直观理解反光板、柔光与硬光的差别。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="154">♥ <span>154</span> 喜欢</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="城市">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=80" alt="开放青年在城市高楼之间寻找几何构图与光影线条" width="800" height="500" loading="lazy"></div>
+        <div class="card-body">
+          <div class="card-meta">城市 · 周末外拍</div>
+          <h3>消失的立面</h3>
+          <p>以老街区立面改造为主题，做前后对照式的影像记录。项目成果将进入四影虎影开放青年的城市影像库。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="73">♥ <span>73</span> 喜欢</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="纪实">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=80" alt="四影虎影开放青年在户外进行人物纪实与自然环境结合拍摄" width="800" height="500" loading="lazy"></div>
+        <div class="card-body">
+          <div class="card-meta">纪实 · 长期开放</div>
+          <h3>开放青年人物志</h3>
+          <p>寻找十位愿意讲述自己故事的开放青年，用环境人像加访谈录音的方式，完成一组可被阅读的影像人物志。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="112">♥ <span>112</span> 喜欢</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="短片">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1502139214982-d0ad755818d8?auto=format&fit=crop&w=800&q=80" alt="四影虎影开放青年的后期工作台与多轨剪辑时间线" width="800" height="500" loading="lazy"></div>
+        <div class="card-body">
+          <div class="card-meta">短片 · 后期专场</div>
+          <h3>把素材再挖一遍</h3>
+          <p>面向有素材但剪不动的开放青年：带上一段卡住的片段，现场重新拉时间线，找到叙事切口与节奏问题。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="88">♥ <span>88</span> 喜欢</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="space">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Open studio</span>
+      <h2>开放摄影工作室与驻场陪跑</h2>
+      <p class="lead">四影虎影开放青年把资源尽量摊在明面上：什么能用、能用多久、需要多少维护费，一次说清。开放青年在棚内拥有独立使用权，同时承担设备归还与复原责任。</p>
+    </div>
+    <div class="space-grid">
+      <div class="space-item">
+        <span class="badge">A 棚 · 8m × 6m</span>
+        <h3>自然光与白背景棚</h3>
+        <p>适合人像定妆、产品静物与访谈类拍摄，配备顶光柔光布、两块 1.2m 反光板与可升降背景纸。</p>
+        <ul>
+          <li>预约时段：每段 2 小时，可连订</li>
+          <li>维护费：开放青年会员 60 元／段</li>
+          <li>随棚提供：三脚架、灯架、色温校色卡</li>
+        </ul>
+      </div>
+      <div class="space-item">
+        <span class="badge">B 棚 · 黑棚</span>
+        <h3>暗调与控制光棚</h3>
+        <p>通体吸光黑幕，适合戏剧性人像、舞台感短片与高对比静物。不提供环境光，完全依赖成员自带布光方案。</p>
+        <ul>
+          <li>预约时段：每段 2 小时，夜间可延长</li>
+          <li>维护费：开放青年会员 80 元／段</li>
+          <li>随棚提供：束光筒、蜂巢、旗板</li>
+        </ul>
+      </div>
+      <div class="space-item">
+        <span class="badge">器材墙</span>
+        <h3>免费借还的共享器材</h3>
+        <p>机身、定焦镜头、录音笔、稳定器与基础灯光按编号登记借还，四影虎影开放青年实行“谁借谁护”的信用记录。</p>
+        <ul>
+          <li>借还时段：每日 10:00—21:00</li>
+          <li>借用上限：单次 3 天</li>
+          <li>押金：免押，需签署器材保护承诺</li>
+        </ul>
+      </div>
+      <div class="space-item">
+        <span class="badge">暗房与后期</span>
+        <h3>胶片冲洗与剪辑工位</h3>
+        <p>黑白胶片手工冲洗、接触印相与扫描工位；后期区配备校色显示器与监听耳机，供开放青年完成声音与画面精修。</p>
+        <ul>
+          <li>开放日：每周二、周四、周六</li>
+          <li>耗材：按实结算，留样登记</li>
+          <li>注意事项：暗房须导师在场</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="flow" style="background:#fff;border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">How it works</span>
+      <h2>成为开放青年的四步</h2>
+      <p class="lead">流程刻意做得简单：报名、见面、动手、展出。四影虎影开放青年不希望流程成为门槛，也不希望“等下一次”成为拖延的理由。</p>
+    </div>
+    <div class="flow">
+      <div class="flow-step">
+        <h3>线上报名</h3>
+        <p>填写创作方向与可用时段，说明你想拍什么。不要求作品集，可以只交一段三百字想法。</p>
+      </div>
+      <div class="flow-step">
+        <h3>见面与分组</h3>
+        <p>参加每月一次的开放青年见面会，现场认识导师与同组伙伴，确定本月共创方向。</p>
+      </div>
+      <div class="flow-step">
+        <h3>动手创作</h3>
+        <p>进入开放摄影工作室与棚区，完成拍摄、冲洗与剪辑。期间可预约至少两次一对一指导。</p>
+      </div>
+      <div class="flow-step">
+        <h3>展出与归档</h3>
+        <p>作品进入季度主题影展，同步收录至四影虎影开放青年影像库，作者保留完整署名权。</p>
+      </div>
+    </div>
+
+    <div class="highlight-grid" style="margin-top:2rem">
+      <div class="highlight">
+        <h3>关于开放青年的年龄与身份</h3>
+        <p>16 至 35 岁均可报名，学生、自由职业者与在职创作者一视同仁。四影虎影开放青年更看重“持续参与”，而不是身份标签。每年会为高三学生与初入职场者保留一定比例的周末专场，避免时间冲突。</p>
+      </div>
+      <div class="highlight">
+        <h3>关于器材与预算</h3>
+        <p>没有相机同样可以开始：开放摄影工作室备有机身与定焦镜头可供借用，手机拍摄也纳入主题影展的评选范围。我们把重点放在观看方式与叙事完整度上，四影虎影开放青年从不以器材价格作为评价标准。</p>
+      </div>
+      <div class="highlight">
+        <h3>关于安全与授权</h3>
+        <p>外拍与棚内拍摄均需签署肖像与场地使用确认。开放青年之间共享作品时，默认保留作者署名，任何转载须经作者同意。涉及未成年人出镜的项目，须有监护人书面许可后方可拍摄。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="voices">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Voices</span>
+      <h2>开放青年怎么说</h2>
+      <p class="lead">来自不同城市的开放青年，把在四影虎影开放青年里的真实体会写在了这里。点击“展开全文”查看完整讲述。</p>
+    </div>
+    <div class="reviews">
+      <article class="review">
+        <p>“第一次进棚的时候连灯架都不会装。导师没有急着替我摆好，而是让我先做出一个最难看的版本，再一起找问题。那个晚上我拍了八十多张废片，最后留下三张，但我知道以后该怎么找光了。”</p>
+        <div class="review-more" id="rv1">“现在我在四影虎影开放青年的城市影像库里有了一组完整的夜行作品。署名是我的名字，说明是我自己写的。这种被认真对待的感觉，比获奖更重要。”</div>
+        <div class="who">
+          <span class="avatar" aria-hidden="true">林</span>
+          <div><b>林宥安</b><span>开放青年成员 · 纪实方向</span></div>
+        </div>
+        <div style="margin-top:.8rem">
+          <button class="mini-btn review-toggle" data-target="rv1" aria-expanded="false">展开全文</button>
+        </div>
+      </article>
+      <article class="review">
+        <p>“我原本以为这类青年影像计划是给科班生的。来之后发现组里有学建筑的、开面馆的、做护理的。大家一起拍一条街的时候，每个人看到的东西都不一样，这反而让作品变得厚。”</p>
+        <div class="review-more" id="rv2">“印象深刻的是季度影展。第一次把自己拍的东西挂在墙上，被陌生人站那儿看了三分钟，那一刻挺确定：开放青年这条路，我还想继续走下去。四影虎影开放青年给了我一个不急着证明自己的地方。”</div>
+        <div class="who">
+          <span class="avatar" aria-hidden="true">周</span>
+          <div><b>周澄澄</b><span>开放青年成员 · 短片方向</span></div>
+        </div>
+        <div style="margin-top:.8rem">
+          <button class="mini-btn review-toggle" data-target="rv2" aria-expanded="false">展开全文</button>
+        </div>
+      </article>
+      <article class="review">
+        <p>“后来我带着自己的团队回来了，身份从成员变成驻场导师。开放摄影工作室里最难教的不是技术，是让学生相信自己的直觉值得被拍出来。”</p>
+        <div class="review-more" id="rv3">“四影虎影开放青年有一个我很喜欢的规则：每次评审，先讲你看到了什么，再讲你拍到了什么。这个顺序一换，很多争论就消失了，剩下的都是关于影像本身的对话。”</div>
+        <div class="who">
+          <span class="avatar" aria-hidden="true">陈</span>
+          <div><b>陈牧野</b><span>驻场导师 · 人像与布光</span></div>
+        </div>
+        <div style="margin-top:.8rem">
+          <button class="mini-btn review-toggle" data-target="rv3" aria-expanded="false">展开全文</button>
+        </div>
+      </article>
+    </div>
+    <p style="margin-top:1.6rem">
+      <button class="mini-btn" id="copyLink" data-url="https://www.siyinghuying-openyouth.cn/#voices">🔗 复制本页口碑链接</button>
+      <button class="mini-btn" id="shareBtn">↗ 分享给朋友</button>
+    </p>
+  </div>
+</section>
+
+<section class="section" id="faq" style="background:#fff;border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="section-head center" style="margin-inline:auto;text-align:center">
+      <span class="kicker">FAQ</span>
+      <h2>关于四影虎影开放青年的常见问题</h2>
+      <p class="lead">点击问题即可展开答案，若仍有疑问可在加入区域留下联系方式，我们会在两个工作日内回复。</p>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>四影虎影开放青年是什么？</summary>
+        <p>这是一个面向 16 至 35 岁青年的影像共创计划，提供开放摄影棚、器材租借、导师陪跑和主题影展发布，帮助开放青年把想法变成完整的影像作品。</p>
+      </details>
+      <details>
+        <summary>加入四影虎影开放青年需要基础吗？</summary>
+        <p>不需要专业基础。我们设置了入门营、进阶工作坊和自由开放时段，零基础青年可以先从入门营开始，逐步过渡到独立创作。手机拍摄也可以参与，四影虎影开放青年看重的是持续参与与叙事完成度。</p>
+      </details>
+      <details>
+        <summary>开放摄影工作室如何预约？</summary>
+        <p>在页面顶部导航进入“开放空间”板块，选择时段与棚型后提交预约意愿，工作人员会在两个工作日内确认时段并发送到场指引。棚区以 2 小时为一段，可连订多段。</p>
+      </details>
+      <details>
+        <summary>作品会被收录或展出吗？</summary>
+        <p>每季度举办一次开放青年主题影展，入围作品将在线上影像库与线下展墙同步呈现，并获得作者署名与创作说明收录。未入围的作品同样会归档保存，供作者后续修改与再提交。</p>
+      </details>
+      <details>
+        <summary>需要缴纳费用吗？</summary>
+        <p>报名、导师指导、主题影展与影像库归档均不收取费用。开放摄影工作室按时段收取低额维护费，用于灯架、背景纸与耗材的更换；暗房耗材按实际使用结算。</p>
+      </details>
+      <details>
+        <summary>外地开放青年能参与吗？</summary>
+        <p>可以参与线上陪跑与远程评审，每季度会安排一次集中线下开放周，方便外地成员到棚拍摄。四影虎影开放青年同时支持各地自建小组，由驻场导师线上跟进。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="join">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <span class="kicker" style="color:var(--accent-soft)">Join us</span>
+        <h2>开放青年的下一个镜头，从你按下开始</h2>
+        <p>留下邮箱，我们会把当月共创排期、棚区可预约时段与见面会通知发送给你。四影虎影开放青年不设淘汰制，只希望每一次参与都真正拍出东西。</p>
+      </div>
+      <form class="cta-form" id="joinForm" novalidate>
+        <label class="sr-only" for="joinEmail" style="position:absolute;left:-9999px">邮箱地址</label>
+        <input type="email" id="joinEmail" name="email" placeholder="你的邮箱地址" autocomplete="email" required>
+        <button class="btn btn-primary" type="submit">获取开放排期</button>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>四影虎影开放青年</h3>
+        <p>一间为开放青年长期点亮的公共暗房。我们提供开放摄影工作室、青年影像共创项目与季度主题影展，让年轻人的观看方式被认真记录。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="footer-list">
+          <li><a href="#about">关于计划</a></li>
+          <li><a href="#projects">共创项目</a></li>
+          <li><a href="#space">开放空间</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>开放时段</h3>
+        <ul class="footer-list">
+          <li>棚区预约：10:00—21:00</li>
+          <li>暗房开放：周二、四、六</li>
+          <li>见面会：每月第一个周六</li>
+          <li>季度影展：每季末最后一周</li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul class="footer-list">
+          <li>邮箱：hello@siyinghuying-openyouth.cn</li>
+          <li>合作：partner@siyinghuying-openyouth.cn</li>
+          <li>地址：开放摄影工作室 · 三层棚区</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 四影虎影开放青年 · 青年影像共创计划</span>
+      <span>开放青年影像库 · 作者保留完整署名权</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+    if(e.target.tagName === 'A'){
+      document.querySelectorAll('.nav a').forEach(function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  // 项目筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#projectGrid .card'));
+  var searchInput = document.getElementById('projectSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var okCat = (currentFilter === 'all') || (cat === currentFilter);
+      var okQ = (!q) || (text.indexOf(q) !== -1);
+      var show = okCat && okQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var on = btn.classList.toggle('on');
+      var num = on ? base + 1 : base;
+      span.textContent = num;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已为这个开放青年项目点赞' : '已取消点赞');
+    });
+  });
+
+  // 收藏切换
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已收藏该项目，可在个人清单查看' : '已取消收藏');
+    });
+  });
+
+  // 评论展开
+  document.querySelectorAll('.review-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var target = document.getElementById(btn.getAttribute('data-target'));
+      if(!target) return;
+      var open = target.classList.toggle('open');
+      btn.textContent = open ? '收起全文' : '展开全文';
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = copyBtn.getAttribute('data-url');
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); showToast('链接已复制，欢迎分享给开放青年'); }
+        catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，欢迎分享给开放青年');
+        }).catch(fallback);
+      } else { fallback(); }
+    });
+  }
+
+  // 分享提示
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({
+          title:'四影虎影开放青年',
+          text:'青年影像共创计划，开放摄影工作室与季度主题影展',
+          url:location.href
+        }).catch(function(){});
+      } else {
+        showToast('请手动复制页面地址分享给你的朋友');
+      }
+    });
+  }
+
+  // 报名表单反馈
+  var joinForm = document.getElementById('joinForm');
+  var joinEmail = document.getElementById('joinEmail');
+  var formMsg = document.getElementById('formMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (joinEmail.value || '').trim();
+    var valid = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+    if(!valid){
+      formMsg.textContent = '请填写有效的邮箱地址，例如 name@example.com';
+      joinEmail.focus();
+      return;
+    }
+    formMsg.textContent = '已收到你的申请，开放排期与棚区时段将发送至 ' + val;
+    joinForm.reset();
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
